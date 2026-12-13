@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transformer Tree — Benjamin Hiltpolt</title>
+<meta name="description" content="A real tiny language model training live in your browser, drawn as a 1-bit tree.">
+<link rel="stylesheet" href="../style.css">
+<style>
+  /* the piece is wider than the text column: 11 px cells need room */
+  #tt { display: block; width: min(calc(100vw - 48px), 1440px); margin: 0 0 0 50%; transform: translateX(-50%);
+        aspect-ratio: 16 / 9; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../index.html">&larr; Benjamin Hiltpolt</a>
+  <article>
+    <h2>Transformer Tree</h2>
+    <p class="meta">2026 · art</p>
+    <canvas id="tt" role="img" aria-label="A real tiny language model training live, drawn as a 1-bit tree"></canvas>  </article>
+</div>
+<script src="transformer-tree/layout.js"></script>
+<script src="transformer-tree/tinygpt.js"></script>
+<script src="transformer-tree/tree.js"></script>
+</body>
+</html>
