@@ -1,0 +1,6 @@
+.claude/
+.DS_Store
+Thumbs.db
+# agent instructions stay local, out of the public site
+AGENTS.md
+CLAUDE.md
